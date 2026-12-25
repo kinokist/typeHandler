@@ -1,0 +1,18 @@
+src/main/java
+ └─ com.project
+     ├─ config
+     │   └─ MyBatisConfig.java
+     ├─ crypto
+     │   ├─ CryptoService.java
+     │   ├─ CryptoProvider.java
+     │   ├─ KsignCryptoService.java
+     │   └─ CryptoStringTypeHandler.java
+     ├─ mapper
+     │   └─ UserMapper.java
+     └─ service
+         └─ UserService.java
+
+src/main/resources
+ ├─ mybatis-config.xml
+ └─ mapper
+     └─ UserMapper.xml
